@@ -89,7 +89,7 @@ def letters_different(word, goal):
 
 def astar(start, goal, words):
     """Return the shortest ladder using A* search, or None."""
-    frontier = [(letters_different(start, goal), 0, start)]   # (f, g, word), h (the idea) is the number of letters that differ, e.g. cold vs warm = 3.
+    frontier = [(letters_different(start, goal), 0, start)]   # (f, g, word), h (the idea) is the number of letters that differ, e.g. cold vs warm = 4.
     parents = {start: None}
     cost = {start: 0}
     explored = 0                                                  # g: steps taken so far 
