@@ -61,11 +61,12 @@ This project answers the question: how can solutions to these puzzles be found?
 
 ### Results:
 
-Puzzle            Ladder lenght       Words explored (BFS)    Words explored (A*)
-cold → warm        4 steps                437                 7 
-card → lard         1 step                 4                  2
+| Puzzle | Ladder length | Words explored (BFS) | Words explored (A*) |
+|---|---|---|---|
+| cold → warm | 4 steps | 437 | 7 |
+| card → lard | 1 step | 4 | 2 |
 
-Both algorithms find a ladder of the same (shortest) lenght, but A* explores far fewer words, and the gap grows as ladders get longer.
+Both algorithms find a ladder of the same (shortest) length, but A* explores far fewer words, and the gap grows as ladders get longer.
 
 
 ## Project files
