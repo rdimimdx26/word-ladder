@@ -2,7 +2,6 @@
 ## Finding Word Ladder Solutions: A Comparison of BFS and A* Search
 CST1440 Assessment 2, Part B (group project) - Middlesex University
 
-<br>
 
 ## The problem
 
@@ -18,6 +17,8 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 For example: COLD → WARM:
 
 COLD → CORD → WORD → WARD → WARM
+
+
 
 This project answers the question: how can solutions to these puzzles be found?
 
