@@ -37,7 +37,7 @@ This project answers the question: how can solutions to these puzzles be found?
 
 
 
- Breadth- First Search (BFS)
+### Breadth- First Search (BFS)
 
 <br>
   - Explores words level by level, using a queue ( collections.deque).
@@ -58,7 +58,7 @@ This project answers the question: how can solutions to these puzzles be found?
 
 
 
-Results:
+### Results:
 
 Puzzle            Ladder lenght       Words explored (BFS)    Words explored (A*)
 cold → warm        4 steps                437                 7 
