@@ -29,7 +29,6 @@ def neighbours(word, words):
     return result
 
 
-
 #bfs
 from collections import deque
 
@@ -58,13 +57,6 @@ def find_word_ladder(start, target, words):
                 queue.append(path + [next_word])
 
     return None
-
-
-
-
-
-
-
 
 
 def build_path(goal, parents):
@@ -103,5 +95,7 @@ def astar(start, goal, words):
                 heapq.heappush(frontier, (new_g + letters_different(nxt, goal), new_g, nxt))  #  letters_different is the function that calculates that number h. So letters_different("cold", "warm") returns h, which here is 3.
     return None, explored
 
-# %%
 
+
+
+# %%

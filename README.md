@@ -97,6 +97,7 @@ python word_ladder.py
 3. Enter a start word and a goal word when asked. 
 **Example output:**
 
+
 ```
 Start word: cold
 Goal word: warm
@@ -106,6 +107,50 @@ cold → cord → word → ward → warm
 Steps: 4
 ```
 <br>
+
+## Input
+
+When you run `python word_ladder.py`, the program asks for two words:
+
+```
+Start word: cold
+Goal word: warm
+```
+
+Each word must:
+- have exactly **four letters**
+- be in the dictionary (`words4.txt`)
+
+Upper or lower case doesn't matter. If a word isn't valid, the program shows a message and asks again.
+
+## Output
+
+```
+BFS: 4 steps, explored 437 words
+A*: 4 steps, explored 7 words
+cold → cord → word → ward → warm
+Steps: 4
+```
+
+| Line | Meaning |
+|---|---|
+| `BFS: 4 steps` | the shortest ladder found by Breadth-First Search has 4 letter changes |
+| `explored 437 words` | how many words BFS checked before reaching the goal |
+| `A*: 4 steps` | A* found a ladder of the same length |
+| `explored 7 words` | how many words A* checked, guided by the "letters different" heuristic |
+| `cold → cord → ...` | the ladder itself: each word changes one letter from the one before |
+| `Steps: 4` | the total number of changes in the ladder |
+
+If no ladder exists between the two words, the program prints a message instead.
+
+
+## How to interpret the results
+
+- **Both algorithms find the shortest ladder.** BFS checks words level by level, and A* uses an admissible heuristic, so both are optimal.
+- **"Words explored" shows efficiency.** A lower number means less work. In the example, A* checked **7 words** compared with **437 for BFS**, because the heuristic guides it towards the goal.
+- **The gap grows on longer ladders.** BFS explores in every direction, while A* stays focused on the goal.
+- **Same length, different path:** BFS and A* may show **different ladders** of the same length. Both are correct.
+
 
 ### Graphic (optional)
 
