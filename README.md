@@ -4,6 +4,7 @@ CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 
 
+
 The problem
 
 
@@ -17,6 +18,7 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
   This project answers the question: how can solutions to these puzzles be found?
 
 
+
   Our approach 
 
 
@@ -28,11 +30,13 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
   We solve it with two search algorithms and compare them.
 
 
+
  Breadth- First Search (BFS)
 
   - Explores words level by level, using a queue ( collections.deque).
   - Always finds the shortest ladder.
   - Can explore a very large number of words on long ladders.
+
 
 
 A* Search
@@ -44,6 +48,7 @@ A* Search
 - The heuristic never overestimates the steps left (each step changes only one letter), so A* also finds the shortest ladder, while exploring far fewer words.
 
 
+
 Results:
 
 Puzzle            Ladder lenght       Words explored (BFS)    Words explored (A*)
@@ -51,6 +56,7 @@ cold → warm        4 steps                437                 7
 card → lard         1 step                 4                  2
 
 Both algorithms find a ladder of the same (shortest) lenght, but A* explores far fewer words, and the gap grows as ladders get longer.
+
 
 
 Project files
@@ -76,6 +82,8 @@ python word_ladder.py
 
 3. Enter a start word and a goal word when asked. Example output:
 Start word: cold
+
+
 
 Goal word: warm
 BFS: 4 steps, explored 437 words
