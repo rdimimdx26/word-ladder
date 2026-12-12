@@ -18,7 +18,7 @@ For example: COLD → WARM:
 
 COLD → CORD → WORD → WARD → WARM
 
-<br>
+   <br>
 
 This project answers the question: how can solutions to these puzzles be found?
 
