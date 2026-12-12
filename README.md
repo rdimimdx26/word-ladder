@@ -1,9 +1,9 @@
 # Word-Ladder
-## Finding Word Ladder Solutions: A Comparison of BFS and A* Search
+# Finding Word Ladder Solutions: A Comparison of BFS and A* Search
 CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 
-## The problem
+### The problem
 
 
 A common newspaper puzzle asks readers to change one four-letter word into another:
@@ -82,7 +82,7 @@ Both algorithms find a ladder of the same (shortest) length, but A* explores far
 
 
 
-How to run
+How to run: 
 
 1. Clone the repository:
 git clone https://github.com/rdimimdx26/word-ladder.git
