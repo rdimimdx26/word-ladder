@@ -80,7 +80,7 @@ def build_path(goal, parents):
         word = parents[word]
     return path[::-1]
 
-# Taking the smalest item 
+# Frontier holds (f, g, word): f = g + h, h = letters different from goal
 import heapq
 def letters_different(word, goal):
     """Heuristic: how many letters still differ from the goal"""
@@ -99,11 +99,11 @@ def astar(start, goal, words):
         explored += 1
         if word == goal:
             return build_path(goal, parents), explored
-        for nxt in neighbours( word, words):
+        for nxt in neighbours(word, words):
             new_g = g + 1
             if nxt not in cost or new_g < cost[nxt]:
                 cost[nxt] = new_g
-                parents [nxt] = word
+                parents[nxt] = word
                 heapq.heappush(frontier, (new_g + letters_different(nxt, goal), new_g, nxt))  #  letters_different is the function that calculates that number h. So letters_different("cold", "warm") returns h, which here is 3.
     return None, explored
 
