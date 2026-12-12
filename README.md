@@ -7,8 +7,8 @@ CST1440 Assessment 2, Part B(group project) - Middlesex University
 The problem
 
 A common newspaper puzzle asks readers to change one four-letter word into another:
- # Only one letter can be changed each turn
- # Afetr every turn, the word must be a valid four-letter word.
+ #Only one letter can be changed each turn
+ #Afeter every turn, the word must be a valid four-letter word.
   For example: COLD → WARM:
 
   COLD → CORD → WORD → WARD → WARM
@@ -18,9 +18,9 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
   Our approach 
 
   We treat the puzzle as a graph search problem:
-  # Each valid word in words4.txt is a node( a state).
-  # Two words are connected if they differ by exactly one letter.
-  # A solution ( a "ladder") is a path from the start word to the goal word.
+  #Each valid word in words4.txt is a node( a state).
+  #Two words are connected if they differ by exactly one letter.
+  #A solution ( a "ladder") is a path from the start word to the goal word.
 
   We solve it with two search algorithms and compare them.
 
@@ -95,11 +95,11 @@ The program checks that:
 
 Team:
 
-Name                                     Contribution
-
-Rumyana Dimitrova                      astar with the "letters different" heuristic, plus counting explored words, Tests for every function, plus the README
-Blessing Sesay                         main: user input, checking the words are valid, printing the ladder
-Rashfikul Islam Rabby                  load_words and neighbours, the foundation everyone else uses
-Muhammad H Khan                        Bar chart comparing words explored by BFS and A* (plotnine) 
-Lerin D Ogunleye                       Comparison between BFS and A* heuristic search 
-Aryan Illathuveliyil Suseel            bfs and rebuilding the path (the main solver)
+| Name | Contribution |
+|---|---|
+| Rumyana Dimitrova | A* with the "letters different" heuristic, plus counting explored words; tests for every function; the README |
+| Blessing Sesay | Main: user input, checking the words are valid, printing the ladder |
+| Rashfikul Islam Rabby | `load_words` and `neighbours`, the foundation everyone else uses |
+| Muhammad H Khan | Bar chart comparing words explored by BFS and A* (plotnine) |
+| Lerin D Ogunleye | Comparison between BFS and A* heuristic search |
+| Aryan Illathuveliyil Suseel | BFS and rebuilding the path (the main solver) |
