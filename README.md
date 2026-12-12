@@ -3,7 +3,9 @@
 CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 
+
 The problem
+
 
 A common newspaper puzzle asks readers to change one four-letter word into another:
  #Only one letter can be changed each turn
@@ -14,7 +16,9 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 
   This project answers the question: how can solutions to these puzzles be found?
 
+
   Our approach 
+
 
   We treat the puzzle as a graph search problem:
   #Each valid word in words4.txt is a node( a state).
@@ -23,11 +27,13 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 
   We solve it with two search algorithms and compare them.
 
+
  Breadth- First Search (BFS)
 
   - Explores words level by level, using a queue ( collections.deque).
   - Always finds the shortest ladder.
   - Can explore a very large number of words on long ladders.
+
 
 A* Search
 
@@ -37,6 +43,7 @@ A* Search
        h = number of letters that still differ from the goal (the heuristic).
 - The heuristic never overestimates the steps left (each step changes only one letter), so A* also finds the shortest ladder, while exploring far fewer words.
 
+
 Results:
 
 Puzzle            Ladder lenght       Words explored (BFS)    Words explored (A*)
@@ -44,6 +51,7 @@ cold → warm        4 steps                437                 7
 card → lard         1 step                 4                  2
 
 Both algorithms find a ladder of the same (shortest) lenght, but A* explores far fewer words, and the gap grows as ladders get longer.
+
 
 Project files
 
@@ -54,6 +62,7 @@ Ladder_graphic.py       Draws a ladder as coloured letter tiles (matplotlib)
 ladder_ggplot.py        Bar chart comparing words explored by BFS and A* (plotnine)
 ladder_network.py       Network graph of the search space, BFS vs A* side by side(networkx)   
 README.md               This file
+
 
 
 How to run
@@ -85,6 +94,7 @@ python ladder_ggplot.py
 python ladder_network.py
 
 Each one saves a .png image in the project folder.
+
 
 Input checks
 The program checks that:
