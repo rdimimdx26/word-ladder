@@ -18,16 +18,6 @@ For example, COLD can be changed into WARM in 4 steps:
 **COLD → CORD → WORD → WARD → WARM**
 
 
-For example, changing COLD into WARM in 4 steps:
-
-```
-COLD
-CORD
-WORD
-WARD
-WARM
-```
-
    <br>
 
 This project answers the question: how can solutions to these puzzles be found?
@@ -93,26 +83,28 @@ Both algorithms find a ladder of the same (shortest) length, but A* explores far
 
 
 
-How to run: 
+### How to run: 
 
 1. Clone the repository:
+```bash
 git clone https://github.com/rdimimdx26/word-ladder.git
 cd word-ladder
-
+```
 2. Run the solver (standard Python only, no extra packages needed):
+```bash
 python word_ladder.py
+```
+3. Enter a start word and a goal word when asked. 
+**Example output:**
 
-3. Enter a start word and a goal word when asked. Example output:
+```
 Start word: cold
-
-<br>
-
 Goal word: warm
 BFS: 4 steps, explored 437 words
 A*: 4 steps, explored 7 words
 cold → cord → word → ward → warm
 Steps: 4
-
+```
 <br>
 
 ### Graphic (optional)
