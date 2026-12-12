@@ -118,14 +118,15 @@ Then run any of:
 | `ladder_ggplot.py` | Bar chart of words explored by BFS and A* (plotnine) |
 | `ladder_network.py` | Network graph of the search space (networkx) |
 ```bash
-
 ```
 Each one saves a `.png` image in the project folder.
 
 <br>
 
 # Input checks
+
 The program checks that:
+
 - both words have exactly four letters
 - both words are in the dictionary
 - a ladder actually exists (otherwise it prints a message instead of crashing)
