@@ -1,7 +1,6 @@
 # word-ladder
-(CST1440 Assessment 2, Part B)
-Finding World Ladder Solutions: A Comparison of BFS and A* Search
-CST1440 Assessment 2, Part B(group project) - Middlesex University
+## Finding Word Ladder Solutions: A Comparison of BFS and A* Search
+CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 
 The problem
@@ -78,7 +77,7 @@ Steps: 4
 Graphic (optional)
 The graphics need a few extra packages:
 
-pip install matplotlib networkx pandas plotline
+pip install matplotlib networkx pandas plotnine
 
 Then run any of:
 python ladder_graphic.py
