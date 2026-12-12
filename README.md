@@ -67,16 +67,16 @@ card → lard         1 step                 4                  2
 Both algorithms find a ladder of the same (shortest) lenght, but A* explores far fewer words, and the gap grows as ladders get longer.
 
 
+## Project files
 
-Project files
-
-File                    Purpose
-word_ladder.py          Main program: loads the dictionary, runs BFS and A*, compares them
-words4.txt              Dictionary of valid four-letter words
-Ladder_graphic.py       Draws a ladder as coloured letter tiles (matplotlib)
-ladder_ggplot.py        Bar chart comparing words explored by BFS and A* (plotnine)
-ladder_network.py       Network graph of the search space, BFS vs A* side by side(networkx)   
-README.md               This file
+| File | Purpose |
+|---|---|
+| `word_ladder.py` | Main program: loads the dictionary, runs BFS and A*, compares them |
+| `words4.txt` | Dictionary of valid four-letter words |
+| `ladder_graphic.py` | Draws a ladder as coloured letter tiles (matplotlib) |
+| `ladder_ggplot.py` | Bar chart comparing words explored by BFS and A* (plotnine) |
+| `ladder_network.py` | Network graph of the search space, BFS vs A* side by side (networkx) |
+| `README.md` | This file |
 
 
 
