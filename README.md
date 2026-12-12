@@ -48,7 +48,7 @@ This project answers the question: how can solutions to these puzzles be found?
 
 
 
-### A* Search
+### A* Heuristic Search
 
 <br>
 
