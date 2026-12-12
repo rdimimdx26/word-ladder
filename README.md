@@ -13,9 +13,20 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
  
 
 
-For example: COLD → WARM:
+For example, COLD can be changed into WARM in 4 steps:
 
-COLD → CORD → WORD → WARD → WARM
+**COLD → CORD → WORD → WARD → WARM**
+
+
+For example, changing COLD into WARM in 4 steps:
+
+```
+COLD
+CORD
+WORD
+WARD
+WARM
+```
 
    <br>
 
