@@ -23,7 +23,7 @@ This project answers the question: how can solutions to these puzzles be found?
 
 
 
-## Our approach 
+### Our approach 
 
    <br>
 
@@ -69,7 +69,7 @@ This project answers the question: how can solutions to these puzzles be found?
 Both algorithms find a ladder of the same (shortest) length, but A* explores far fewer words, and the gap grows as ladders get longer.
 
 
-## Project files
+### Project files
 
 | File | Purpose |
 |---|---|
@@ -104,17 +104,24 @@ Steps: 4
 
 <br>
 
-Graphic (optional)
+### Graphic (optional)
+
 The graphics need a few extra packages:
-
+```bash
 pip install matplotlib networkx pandas plotnine
-
+```
 Then run any of:
+
+|---|---|
+| `ladder_graphic.py` | The ladder as coloured letter tiles (matplotlib) |
+| `ladder_ggplot.py` | Bar chart of words explored by BFS and A* (plotnine) |
+| `ladder_network.py` | Network graph of the search space (networkx) |
+```bash
 python ladder_graphic.py
 python ladder_ggplot.py
 python ladder_network.py
-
-Each one saves a .png image in the project folder.
+```
+Each one saves a `.png` image in the project folder.
 
 <br>
 
