@@ -10,14 +10,17 @@ CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 A common newspaper puzzle asks readers to change one four-letter word into another:
  - Only one letter can be changed each turn
+ 
  - A feter every turn, the word must be a valid four-letter word. 
+ 
+ - Can explore a very large number of words on long ladders.
 
 
  For example: COLD → WARM:
 
-  COLD → CORD → WORD → WARD → WARM
+COLD → CORD → WORD → WARD → WARM
 
-  This project answers the question: how can solutions to these puzzles be found?
+This project answers the question: how can solutions to these puzzles be found?
 
 
 
@@ -43,7 +46,7 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 
 
 
-A* Search
+### A* Search
 
 <br>
 
