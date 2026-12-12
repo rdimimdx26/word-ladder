@@ -29,9 +29,9 @@ This project answers the question: how can solutions to these puzzles be found?
 
   We treat the puzzle as a graph search problem:
 
-  - Each valid word in words4.txt is a node( a state).
+  - Each valid word in words4.txt is a node(a state).
   - Two words are connected if they differ by exactly one letter.
-  - A solution ( a "ladder") is a path from the start word to the goal word.
+  - A solution (a "ladder") is a path from the start word to the goal word.
 
   We solve it with two search algorithms and compare them.
 
@@ -40,7 +40,8 @@ This project answers the question: how can solutions to these puzzles be found?
 ### Breadth- First Search (BFS)
 
 <br>
-  - Explores words level by level, using a queue ( collections.deque).
+
+  - Explores words level by level, using a queue (collections.deque).
   - Always finds the shortest ladder.
   - Can explore a very large number of words on long ladders.
 
