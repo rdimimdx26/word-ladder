@@ -27,3 +27,31 @@ def neighbours(word, words):
                 result.append(new_word)
 
     return result
+
+from collections import deque
+
+def find_word_ladder(start, target, words):
+    """Find the shortest word ladder from start to target using BFS."""
+    start = start.lower()
+    target = target.lower()
+
+    if start not in words or target not in words or len(start) != len(target):
+        return None
+    if start == target:
+        return [start]
+    queue = deque([[start]])
+    visited = {start}
+
+    while queue:
+        path = queue.popleft()
+        current_word = path[-1]
+
+        for next_word in neighbours(current_word, words):
+            if next_word == target:
+                return path + [next_word]
+
+            if next_word not in visited:
+                visited.add(next_word)
+                queue.append(path + [next_word])
+
+    return None
