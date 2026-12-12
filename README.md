@@ -2,7 +2,6 @@
 ## Finding Word Ladder Solutions: A Comparison of BFS and A* Search
 CST1440 Assessment 2, Part B (group project) - Middlesex University
 
-
 <br>
 
 ## The problem
