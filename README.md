@@ -9,7 +9,6 @@ CST1440 Assessment 2, Part B (group project) - Middlesex University
 A common newspaper puzzle asks readers to change one four-letter word into another:
 
  -  Only one letter can be changed each turn
- 
  - A fewer every turn, the word must be a valid four-letter word. 
  
 
@@ -29,9 +28,10 @@ This project answers the question: how can solutions to these puzzles be found?
    <br>
 
   We treat the puzzle as a graph search problem:
-  #Each valid word in words4.txt is a node( a state).
-  #Two words are connected if they differ by exactly one letter.
-  #A solution ( a "ladder") is a path from the start word to the goal word.
+
+  - Each valid word in words4.txt is a node( a state).
+  - Two words are connected if they differ by exactly one letter.
+  - A solution ( a "ladder") is a path from the start word to the goal word.
 
   We solve it with two search algorithms and compare them.
 
