@@ -112,6 +112,7 @@ pip install matplotlib networkx pandas plotnine
 ```
 Then run any of:
 
+| Script | What it draws |
 |---|---|
 | `ladder_graphic.py` | The ladder as coloured letter tiles (matplotlib) |
 | `ladder_ggplot.py` | Bar chart of words explored by BFS and A* (plotnine) |
