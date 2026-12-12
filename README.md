@@ -16,7 +16,7 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
  - Can explore a very large number of words on long ladders.
 
 
- For example: COLD → WARM:
+For example: COLD → WARM:
 
 COLD → CORD → WORD → WARD → WARM
 
@@ -24,7 +24,7 @@ This project answers the question: how can solutions to these puzzles be found?
 
 
 
-  Our approach 
+## Our approach 
 
    <br>
 
