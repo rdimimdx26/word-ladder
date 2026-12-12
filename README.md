@@ -3,15 +3,17 @@
 CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 
+<br>
 
-
-The problem
+## The problem
 
 
 A common newspaper puzzle asks readers to change one four-letter word into another:
- #Only one letter can be changed each turn
- #Afeter every turn, the word must be a valid four-letter word.
-  For example: COLD → WARM:
+ - Only one letter can be changed each turn
+ - A feter every turn, the word must be a valid four-letter word. 
+
+
+ For example: COLD → WARM:
 
   COLD → CORD → WORD → WARD → WARM
 
@@ -21,6 +23,7 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 
   Our approach 
 
+   <br>
 
   We treat the puzzle as a graph search problem:
   #Each valid word in words4.txt is a node( a state).
@@ -33,6 +36,7 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 
  Breadth- First Search (BFS)
 
+<br>
   - Explores words level by level, using a queue ( collections.deque).
   - Always finds the shortest ladder.
   - Can explore a very large number of words on long ladders.
@@ -40,6 +44,8 @@ A common newspaper puzzle asks readers to change one four-letter word into anoth
 
 
 A* Search
+
+<br>
 
 - Explores the most promissing word first, using a priority queue (heapq).
 - Each word is scored with f = g + h:
@@ -83,13 +89,15 @@ python word_ladder.py
 3. Enter a start word and a goal word when asked. Example output:
 Start word: cold
 
-
+<br>
 
 Goal word: warm
 BFS: 4 steps, explored 437 words
 A*: 4 steps, explored 7 words
 cold → cord → word → ward → warm
 Steps: 4
+
+<br>
 
 Graphic (optional)
 The graphics need a few extra packages:
@@ -103,6 +111,7 @@ python ladder_network.py
 
 Each one saves a .png image in the project folder.
 
+<br>
 
 Input checks
 The program checks that:
