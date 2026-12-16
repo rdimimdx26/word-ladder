@@ -66,7 +66,7 @@ This project answers the question: how can solutions to these puzzles be found?
 
 
 
-  | | Breadth-First Search (BFS) | A* heuristic search |
+| | Breadth-First Search (BFS) | A* heuristic search |
 |---|---|---|
 | **How it searches** | Level by level, in every direction | Most promising word first |
 | **Data structure** | Queue (`collections.deque`) | Priority queue (`heapq`) |
