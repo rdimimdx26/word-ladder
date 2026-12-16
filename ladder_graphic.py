@@ -84,7 +84,7 @@ def astar(start, goal, words):
 
     return None, explored
 
-#%%
+
 #
 #graph
 # 
@@ -138,9 +138,9 @@ def display_graph(words, start, goal, path):
 
 
 
-#%%
+
 # Main program
-# %%
+
 words = load_words("words4.txt")
 
 start = input("Enter starting word: ").lower().strip()
@@ -154,4 +154,4 @@ if path:
 else:
     print("No solution found")
 
-# %%
+
