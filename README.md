@@ -3,7 +3,7 @@
 CST1440 Assessment 2, Part B (group project) - Middlesex University
 
 
-### The problem
+### About the puzzle
 
 
 A common newspaper puzzle asks readers to change one four-letter word into another:
