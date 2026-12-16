@@ -9,7 +9,7 @@ CST1440 Assessment 2, Part B (group project) - Middlesex University
 A common newspaper puzzle asks readers to change one four-letter word into another:
 
  -  Only one letter can be changed each turn
- - A fewer every turn, the word must be a valid four-letter word. 
+ -  After every turn, the word must be a valid four-letter word. 
  
 
 
@@ -28,37 +28,55 @@ This project answers the question: how can solutions to these puzzles be found?
 
    <br>
 
-  We treat the puzzle as a graph search problem:
+  We treat the puzzle as a **graph search problem**:
 
-  - Each valid word in words4.txt is a node(a state).
+  - Each valid word in words4.txt is node(a state).
   - Two words are connected if they differ by exactly one letter.
   - A solution (a "ladder") is a path from the start word to the goal word.
+
+  | Part | In the Word Ladder |
+|---|---|
+| **State** | a four-letter word from `words4.txt` |
+| **Initial state** | the start word |
+| **Action** | change one letter to make another valid word |
+| **Goal test** | the current word equals the goal word |
+| **Path cost** | 1 per letter change |
+
 
   We solve it with two search algorithms and compare them.
 
 
-
-### Breadth- First Search (BFS)
+### "Breadth-First" Search (BFS)
 
 <br>
-
-  - Explores words level by level, using a queue (collections.deque).
+  - Explores words level by level, using a queue (`collections.deque`).
   - Always finds the shortest ladder.
   - Can explore a very large number of words on long ladders.
 
 
-
-### A* Heuristic Search
+  ### A* Heuristic Search
 
 <br>
 
-- Explores the most promissing word first, using a priority queue (heapq).
+- Explores the most promising word first, using a priority queue (heapq).
 - Each word is scored with f = g + h:
        g = steps taken so far
        h = number of letters that still differ from the goal (the heuristic).
 - The heuristic never overestimates the steps left (each step changes only one letter), so A* also finds the shortest ladder, while exploring far fewer words.
 
 
+
+  | | Breadth-First Search (BFS) | A* heuristic search |
+|---|---|---|
+| **How it searches** | Level by level, in every direction | Most promising word first |
+| **Data structure** | Queue (`collections.deque`) | Priority queue (`heapq`) |
+| **How words are chosen** | First in, first out | Lowest score **f = g + h** |
+| **g** | – | Steps taken so far |
+| **h (heuristic)** | – | Letters still different from the goal |
+| **Finds the shortest ladder?** | ✅ Yes | ✅ Yes (the heuristic never overestimates) |
+| **Words explored** | Many, especially on long ladders | Far fewer, guided towards the goal |
+
+---
 
 ### Results:
 
@@ -85,7 +103,7 @@ Both algorithms find a ladder of the same (shortest) length, but A* explores far
 
 ### How to run: 
 
-1. Clone the repository:
+1. **Clone the repository:**
 ```bash
 git clone https://github.com/rdimimdx26/word-ladder.git
 cd word-ladder
@@ -95,8 +113,8 @@ cd word-ladder
 python word_ladder.py
 ```
 3. Enter a start word and a goal word when asked. 
-**Example output:**
 
+**Example output:**
 
 ```
 Start word: cold
@@ -151,6 +169,13 @@ If no ladder exists between the two words, the program prints a message instead.
 - **The gap grows on longer ladders.** BFS explores in every direction, while A* stays focused on the goal.
 - **Same length, different path:** BFS and A* may show **different ladders** of the same length. Both are correct.
 
+# Input checks
+
+The program checks that:
+
+- both words have exactly four letters
+- both words are in the dictionary
+- a ladder actually exists (otherwise it prints a message instead of crashing)
 
 ### Graphic (optional)
 
@@ -171,13 +196,14 @@ Each one saves a `.png` image in the project folder.
 
 <br>
 
-# Input checks
+## Limitations and future work
 
-The program checks that:
+- The dictionary only contains **four-letter words**; other lengths would need a different word list.
+- BFS can become slow on long ladders because it explores so many words.
+- The heuristic only counts different letters; a smarter heuristic could guide A* even better.
+- A simple graphical interface (for example, with Streamlit) could make the solver easier to use.
 
-- both words have exactly four letters
-- both words are in the dictionary
-- a ladder actually exists (otherwise it prints a message instead of crashing)
+---
 
 # Team:
 
