@@ -136,22 +136,34 @@ def display_graph(words, start, goal, path):
     plt.show()
 
 
+# Compare
 
 
 
 # Main program
+def main():
+    words = load_words("words4.txt")
 
-words = load_words("words4.txt")
+    start = input("Enter start word: ").strip().lower()
+    goal = input("Enter goal word: ").strip().lower()
 
-start = input("Enter starting word: ").lower().strip()
-goal = input("Enter target word: ").lower().strip()
+    for w in (start, goal):
+        if len(w) != 4:
+            print(f"'{w}' must have exactly 4 letters.")
+            return
+        if w not in words:
+            print(f"'{w} is not in the dictionary.")
+            return
 
-path = find_word_ladder(start, goal, words)
+start = input("Start word: ").strip().lower()
+compare(start, goal, words)
 
-if path:
-    print("BFS solution:", " -> ".join(path))
-    display_graph(words, start, goal, path)
+ladder, explored = bfs(start, goal, words)
+if ladder is None:
+    print(f"No ladder exists from '{start} to '{goal}.")
 else:
-    print("No solution found")
+    print(" -> ".join(ladder))
+    print(f"Steps: {len(ladder) - 1}")
 
-
+if __name__ == "__main__":
+    main()
