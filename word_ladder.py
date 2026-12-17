@@ -2,7 +2,6 @@
 # %%
 import string
 import heapq
-import networkx as nx
 import matplotlib.pyplot as plt
 from collections import deque
 
@@ -74,6 +73,7 @@ def build_path(goal, parents):
 
 # Frontier holds (f, g, word): f = g + h, h = letters different from goal
 import heapq
+
 def letters_different(word, goal):
     """Heuristic: how many letters still differ from the goal"""
     return sum(1 for a, b in zip(word, goal)if a != b)
@@ -84,7 +84,7 @@ def astar(start, goal, words):
     frontier = [(letters_different(start, goal), 0, start)]   # (f, g, word), h (the idea) is the number of letters that differ, e.g. cold vs warm = 4.
     parents = {start: None}
     cost = {start: 0}
-    explored = 0                                                  # g: steps taken so far 
+    explored = 0                                                  
 
     while frontier:
         f, g, word = heapq.heappop(frontier)                      # the word with the LOWEST f
