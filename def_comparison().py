@@ -1,3 +1,4 @@
+# %%
 import string
 import heapq
 import time
@@ -322,3 +323,5 @@ if __name__ == "__main__":
     goal = "warm"
 
     compare_searches(start, goal, words)
+
+# %%
