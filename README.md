@@ -45,6 +45,30 @@ This project answers the question: how can solutions to these puzzles be found?
 
   We solve it with two search algorithms and compare them.
 
+  ### Why did we choose Breadth First and A* heauristic search.
+
+  We are looking at the word ladder problem, as a search problem,
+  where every valid 4 letter word is a node and if they differ by one letter they are connected.
+  The solution is a path through a graph and the question is which algorithm fits best?
+  Eventhough there are five separate algorithms and they follow the same basic loop,
+  each one chooses the next word differently and we are looking for the shortest path to our solution.
+  Therefore we have collectively share the same opinion that the BFS is the best choice for our task.
+  The reasons: BFS explores the graph level by level and step by step, where each step costs 1, so authomatically 
+  finds the shortest ladder. BFS does not require any extra information regarding the problem, it uses only the dictionary.
+  The state space is small - only 1855 word,so BFS runs instantly.
+
+  It is simple, there is no heauristic to design or justify so there is less that could go wrong.
+  Compared with A* heuristc search, BFS is also more suitable for a small dictionaries, while A* could be a better choice for much larger dictionaries. A* search backdraw is that explores fewer words and ignores words with a high f causing them to sit in the queue, and in most cases reaches the goal, before it ever reaches them, something like a shorcut. It is fast, optimal and uses a priority queue of container with words that are waiting to be explored. It takes a word out, and if its the goal, rebulds the path and stops. A* it never overestimates the real cost to reach the goal. Respectively Depth First search and Greedy Best-First are less suitable, as they don't guarantee the shortest solution. And Uniform Cost search expands whichever node has the lowest cost and it can be useful, when edges cost different amounts, but in the word ladder problem, every move cost exactly the same. In this task we are utilising BFS as our primary search and we are making a comparasion with A* heuristic search to find a solution to the word puzzle. 
+
+  ### heapq and deque v/s Phyton objects:
+
+  BFS takes words in the order they went in (FIFO), so we are using a deque.
+  Removing words from the front with Phyton list.pop() and from the end list.pop(0), would make the process much slower,
+  as BFS principle is First in First out, so it removes from the front, which cause shifting and moving every remaining item along, causing the queue to grow.That is much slower process. A deque takes a word off the front without causing other items to move and
+
+ 
+
+
 
 ### "Breadth-First" Search (BFS)
 
