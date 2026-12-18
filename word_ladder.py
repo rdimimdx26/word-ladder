@@ -31,7 +31,6 @@ def neighbours(word, words):
 
     return result
 
-
 #bfs
 
 def find_word_ladder(start, target, words):
@@ -97,9 +96,7 @@ def astar(start, goal, words):
                 heapq.heappush(frontier, (new_g + letters_different(nxt, goal), new_g, nxt))  #  letters_different is the function that calculates that number h. So letters_different("cold", "warm") returns h, which here is 3.
     return None, explored
 
-# Compare
-
-
+# Compare is on def_comarison.py
 
 # Main program
 def main():
@@ -116,15 +113,16 @@ def main():
             print(f"'{w} is not in the dictionary.")
             return
 
-start = input("Start word: ").strip().lower()
-compare(start, goal, words)
+    start = input("Start word: ").strip().lower()
 
-ladder, explored = bfs(start, goal, words)
-if ladder is None:
-    print(f"No ladder exists from '{start} to '{goal}.")
-else:
-    print(" -> ".join(ladder))
+    ladder = find_word_ladder(start, goal, words)
+
+    if ladder is None:
+        print(f"No ladder exists from '{start} to '{goal}'.")
+    else:
+        print(" -> ".join(ladder))
     print(f"Steps: {len(ladder) - 1}")
 
 if __name__ == "__main__":
     main()
+# %%
