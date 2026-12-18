@@ -33,7 +33,6 @@ def neighbours(word, words):
 
 
 #bfs
-from collections import deque
 
 def find_word_ladder(start, target, words):
     """Find the shortest word ladder from start to target using BFS."""
@@ -72,7 +71,6 @@ def build_path(goal, parents):
     return path[::-1]
 
 # Frontier holds (f, g, word): f = g + h, h = letters different from goal
-import heapq
 
 def letters_different(word, goal):
     """Heuristic: how many letters still differ from the goal"""
@@ -81,13 +79,13 @@ def letters_different(word, goal):
 
 def astar(start, goal, words):
     """Return the shortest ladder using A* search, or None."""
-    frontier = [(letters_different(start, goal), 0, start)]   # (f, g, word), h (the idea) is the number of letters that differ, e.g. cold vs warm = 4.
+    frontier = [(letters_different(start, goal), 0, start)]   
     parents = {start: None}
     cost = {start: 0}
     explored = 0                                                  
 
     while frontier:
-        f, g, word = heapq.heappop(frontier)                      # the word with the LOWEST f
+        f, g, word = heapq.heappop(frontier)                      
         explored += 1
         if word == goal:
             return build_path(goal, parents), explored
@@ -98,47 +96,6 @@ def astar(start, goal, words):
                 parents[nxt] = word
                 heapq.heappush(frontier, (new_g + letters_different(nxt, goal), new_g, nxt))  #  letters_different is the function that calculates that number h. So letters_different("cold", "warm") returns h, which here is 3.
     return None, explored
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Compare
 
