@@ -61,14 +61,16 @@ This project answers the question: how can solutions to these puzzles be found?
   Compared with A* heuristc search, BFS is also more suitable for a small dictionaries, while A* could be a better choice for much larger dictionaries. A* search backdraw is that explores fewer words and ignores words with a high f causing them to sit in the queue, and in most cases reaches the goal, before it ever reaches them, something like a shorcut. It is fast, optimal and uses a priority queue of container with words that are waiting to be explored. It takes a word out, and if its the goal, rebulds the path and stops. A* it never overestimates the real cost to reach the goal. Respectively Depth First search and Greedy Best-First are less suitable, as they don't guarantee the shortest solution. And Uniform Cost search expands whichever node has the lowest cost and it can be useful, when edges cost different amounts, but in the word ladder problem, every move cost exactly the same. In this task we are utilising BFS as our primary search and we are making a comparasion with A* heuristic search to find a solution to the word puzzle. 
 
   ### heapq and deque v/s Phyton objects:
-
+  
+  To answer this question we need to ask ourselves which word comes next?
   BFS takes words in the order they went in (FIFO), so we are using a deque.
-  Removing words from the front with Phyton list.pop() and from the end list.pop(0), would make the process much slower,
-  as BFS principle is First in First out, so it removes from the front, which cause shifting and moving every remaining item along, causing the queue to grow.That is much slower process. A deque takes a word off the front without causing other items to move and
+  Removing words from the front with Phyton list.pop() or from the end list.pop(0), would make the process much slower,
+  as BFS principle is First in First out, so it removes from the front, which cause shifting and moving every remaining item along, causing the queue to grow.That is much slower process. A deque takes a word off the front and end without causing other items to move and its designed to add and remove at both ends without moving anything in between.
+  So taking a word off the front cost exactly the same, whether 437 words as in the word ladder or thousands.
+  If we were using list.pop() we would be taking the newest word, rather than the oldest, that would turn BFS serch into Debth First Search. It would still find a ladder, but no longer the shortest one.
+  Heapq repeatedly taking the smallest item and A* needs one thing on every single step: the word with the lowest f score.  
 
  
-
-
 
 ### "Breadth-First" Search (BFS)
 
